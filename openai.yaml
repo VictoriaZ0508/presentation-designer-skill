@@ -2,8 +2,8 @@ interface:
   display_name: Presentation Designer
   short_description: Design clear, polished presentations across formats
   default_prompt: Use $presentation-designer to plan and create a polished presentation.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  icon_small: ./icon.svg
+  icon_large: ./icon.svg
 policy:
   products:
   - chatgpt
